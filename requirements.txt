@@ -1,0 +1,29 @@
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 文档解析
+PyMuPDF==1.23.8
+python-docx==1.1.0
+ebooklib==0.18
+
+# Embedding 和向量检索
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+rank-bm25==0.2.2
+
+# 数据库
+aiosqlite==0.19.0
+
+# HTTP 客户端
+httpx==0.26.0
+
+# 工具
+python-dotenv==1.0.0
+pydantic==2.5.3
+numpy==1.26.3
+beautifulsoup4==4.12.3
+lxml==5.1.0
+jieba==0.42.1
+
